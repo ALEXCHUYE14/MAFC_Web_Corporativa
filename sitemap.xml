@@ -4,7 +4,7 @@
         xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
   <url>
     <loc>https://mafcsoftwareeirl.vercel.app/</loc>
-    <lastmod>2026-10-24</lastmod>
+    <lastmod>2026-11-07</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image><image:loc>https://mafcsoftwareeirl.vercel.app/assets/og-image.jpg</image:loc></image:image>
@@ -14,6 +14,9 @@
     <image:image><image:loc>https://mafcsoftwareeirl.vercel.app/public/img/control-inventarios.jpeg</image:loc></image:image>
     <image:image><image:loc>https://mafcsoftwareeirl.vercel.app/public/img/gestion-fisioterapia.jpeg</image:loc></image:image>
     <image:image><image:loc>https://mafcsoftwareeirl.vercel.app/public/img/ventas-bodegas.jpeg</image:loc></image:image>
+    <image:image><image:loc>https://mafcsoftwareeirl.vercel.app/public/img/clinica-dental.jpg</image:loc></image:image>
+    <image:image><image:loc>https://mafcsoftwareeirl.vercel.app/public/img/gestion-gimnasios.jpg</image:loc></image:image>
+    <image:image><image:loc>https://mafcsoftwareeirl.vercel.app/public/img/pos-carnicerias.jpg</image:loc></image:image>
     <video:video>
       <video:thumbnail_loc>https://i.ytimg.com/vi/UoLMCAzx3NM/hqdefault.jpg</video:thumbnail_loc>
       <video:title>MAFC Restaurant: sistema POS para restaurantes (demo completa)</video:title>
