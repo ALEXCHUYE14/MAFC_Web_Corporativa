@@ -1,7 +1,7 @@
 /* =====================================================================
    MAFC Software E.I.R.L. — main.js · JavaScript Vanilla ES6+
    Navbar inteligente · Menú móvil · Reveal on scroll · Bordes reactivos
-   Filtro de portafolio · Modales de video · Videos de YouTube
+   Lightbox de imágenes · Videos de YouTube
    Formulario + WhatsApp · Eventos de Google Analytics
    ===================================================================== */
 (() => {
@@ -16,8 +16,6 @@
     initMobileMenu();
     initReveal();
     initReactiveCards();
-    initPortfolioFilter();
-    initVideoModal();
     initImageLightbox();
     initYouTube();
     initContactForm();
@@ -164,78 +162,8 @@
   }
 
   /* -------------------------------------------------------------------
-     5. Filtro de proyectos por categoría
-  ------------------------------------------------------------------- */
-  function initPortfolioFilter() {
-    const buttons = $$('.filter-btn');
-    const cards = $$('.project-card');
-    if (!buttons.length || !cards.length) return;
-
-    buttons.forEach(btn => {
-      btn.addEventListener('click', () => {
-        const filter = btn.dataset.filter;
-        buttons.forEach(b => b.classList.toggle('active', b === btn));
-        cards.forEach(card => {
-          const cats = (card.dataset.category || '').split(' ');
-          const show = filter === 'all' || cats.includes(filter);
-          card.classList.toggle('hide', !show);
-        });
-      });
-    });
-  }
-
-  /* -------------------------------------------------------------------
-     6. Modal de video (Fisioterapia y Bodegas)
-  ------------------------------------------------------------------- */
-  function initVideoModal() {
-    const modal = $('#videoModal');
-    if (!modal) return;
-    const video    = $('#modalVideo');
-    const source   = $('#modalSource');
-    const titleEl  = $('#modalTitle');
-    const backdrop = $('.modal-backdrop', modal);
-    const closeBtn = $('.modal-close', modal);
-
-    const open = (src, title) => {
-      if (src) {
-        source.src = src;
-        video.setAttribute('poster', modal.dataset.poster || '');
-        video.load();
-      }
-      titleEl.textContent = title || 'Demo del sistema';
-      modal.classList.add('open');
-      modal.setAttribute('aria-hidden', 'false');
-      document.body.style.overflow = 'hidden';
-      const play = video.play();
-      if (play && typeof play.catch === 'function') play.catch(() => {});
-    };
-
-    const close = () => {
-      modal.classList.remove('open');
-      modal.setAttribute('aria-hidden', 'true');
-      document.body.style.overflow = '';
-      try { video.pause(); video.currentTime = 0; } catch (_) {}
-    };
-
-    $$('[data-video]').forEach(trigger => {
-      trigger.addEventListener('click', () => {
-        modal.dataset.poster = trigger.dataset.poster || '';
-        open(trigger.dataset.video, trigger.dataset.title);
-      });
-    });
-
-    closeBtn && closeBtn.addEventListener('click', close);
-    backdrop && backdrop.addEventListener('click', close);
-    document.addEventListener('keydown', e => {
-      if (e.key === 'Escape' && modal.classList.contains('open')) close();
-    });
-  }
-
-  /* -------------------------------------------------------------------
-     6b. Modal de imagen (lightbox): abre en grande las capturas del
-         portafolio, de los sistemas listos y de la galería. Las tarjetas
-         con video (Fisioterapia, Bodegas) siguen abriendo el modal de
-         video de arriba, sin cambios.
+     6b. Modal de imagen (lightbox): abre en grande las capturas de los
+         sistemas listos y de la galería.
   ------------------------------------------------------------------- */
   function initImageLightbox() {
     const triggers = $$('.lightbox-trigger');
@@ -250,7 +178,7 @@
     const closeBtn = $('.modal-close', modal);
 
     const open = (trigger) => {
-      const card = trigger.closest('.project-card, .product-card, .gallery-item');
+      const card = trigger.closest('.product-card, .gallery-item');
       const sourceImg = $('img', trigger);
       const heading   = card && $('h3', card);
       const paragraph = card && $('p', card);

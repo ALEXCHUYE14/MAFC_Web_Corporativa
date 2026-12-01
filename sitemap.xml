@@ -10,9 +10,6 @@
     <image:image><image:loc>https://mafcsoftwareeirl.vercel.app/assets/og-image.jpg</image:loc></image:image>
     <image:image><image:loc>https://mafcsoftwareeirl.vercel.app/public/img/equipo/miguel-flores.jpg</image:loc></image:image>
     <image:image><image:loc>https://mafcsoftwareeirl.vercel.app/public/img/gestion-opticas.png</image:loc></image:image>
-    <image:image><image:loc>https://mafcsoftwareeirl.vercel.app/public/img/pos-restaurantes.jpeg</image:loc></image:image>
-    <image:image><image:loc>https://mafcsoftwareeirl.vercel.app/public/img/control-inventarios.jpeg</image:loc></image:image>
-    <image:image><image:loc>https://mafcsoftwareeirl.vercel.app/public/img/gestion-fisioterapia.jpeg</image:loc></image:image>
     <image:image><image:loc>https://mafcsoftwareeirl.vercel.app/public/img/ventas-bodegas.jpeg</image:loc></image:image>
     <image:image><image:loc>https://mafcsoftwareeirl.vercel.app/public/img/clinica-dental.jpg</image:loc></image:image>
     <image:image><image:loc>https://mafcsoftwareeirl.vercel.app/public/img/sistemas/gymos.jpg</image:loc></image:image>
@@ -22,7 +19,6 @@
     <image:image><image:loc>https://mafcsoftwareeirl.vercel.app/public/img/sistemas/barberia.jpg</image:loc></image:image>
     <image:image><image:loc>https://mafcsoftwareeirl.vercel.app/public/img/sistemas/store-dashboard.jpg</image:loc></image:image>
     <image:image><image:loc>https://mafcsoftwareeirl.vercel.app/public/img/sistemas/mesero-mesas.jpg</image:loc></image:image>
-    <image:image><image:loc>https://mafcsoftwareeirl.vercel.app/public/img/pos-carnicerias.jpg</image:loc></image:image>
     <video:video>
       <video:thumbnail_loc>https://i.ytimg.com/vi/58lYq8le70E/hqdefault.jpg</video:thumbnail_loc>
       <video:title>MAFC Restaurant: sistema POS para restaurantes (demo completa)</video:title>
@@ -32,11 +28,12 @@
       <video:publication_date>2026-10-20T00:33:18+00:00</video:publication_date>
     </video:video>
     <video:video>
-      <video:thumbnail_loc>https://i.ytimg.com/vi/CNvMaLKxeQY/hqdefault.jpg</video:thumbnail_loc>
-      <video:title>POS en la nube con Next.js + Supabase</video:title>
-      <video:description>Sistema POS en la nube para bodegas con boletas, IGV 18% y ventas en tiempo real, desarrollado por MAFC Software.</video:description>
-      <video:player_loc>https://www.youtube-nocookie.com/embed/CNvMaLKxeQY</video:player_loc>
-      <video:publication_date>2026-10-14T04:25:52+00:00</video:publication_date>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/kGs0NmkKxc8/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Así capacitamos a un restaurante en Mafc Restaurant</video:title>
+      <video:description>Implementación y capacitación de Mafc Restaurant en un restaurante real: pedidos desde el celular y comandas al instante.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/kGs0NmkKxc8</video:player_loc>
+      <video:duration>49</video:duration>
+      <video:publication_date>2026-11-12T20:06:33+00:00</video:publication_date>
     </video:video>
   </url>
 </urlset>

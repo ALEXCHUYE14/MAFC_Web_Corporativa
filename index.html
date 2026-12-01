@@ -220,15 +220,16 @@
       },
       {
         "@type": "VideoObject",
-        "name": "Hice un POS en la nube con Next.js + Supabase",
-        "description": "Sistema POS en la nube para bodegas con Next.js + Supabase, con boletas, IGV 18% y ventas en tiempo real.",
-        "thumbnailUrl": "https://i.ytimg.com/vi/CNvMaLKxeQY/hqdefault.jpg",
-        "uploadDate": "2026-10-14T04:25:52+00:00",
-        "embedUrl": "https://www.youtube-nocookie.com/embed/CNvMaLKxeQY",
-        "contentUrl": "https://www.youtube.com/watch?v=CNvMaLKxeQY",
+        "name": "Así capacitamos a un restaurante en Mafc Restaurant",
+        "description": "Implementación y capacitación de Mafc Restaurant en La Campiña La Previa: el equipo de salón y caja aprende a tomar pedidos desde el celular y enviar la comanda impresa al instante.",
+        "thumbnailUrl": "https://i.ytimg.com/vi/kGs0NmkKxc8/hqdefault.jpg",
+        "uploadDate": "2026-11-12T20:06:33+00:00",
+        "embedUrl": "https://www.youtube-nocookie.com/embed/kGs0NmkKxc8",
+        "contentUrl": "https://www.youtube.com/watch?v=kGs0NmkKxc8",
         "publisher": {
           "@id": "https://mafcsoftwareeirl.vercel.app/#organization"
-        }
+        },
+        "duration": "PT49S"
       },
       {
         "@type": "VideoObject",
@@ -531,7 +532,7 @@
       <div class="desktop-nav items-center gap-8">
         <a href="#inicio"     class="nav-link" data-section="inicio">Inicio</a>
         <a href="#sistemas"   class="nav-link" data-section="sistemas">Sistemas</a>
-        <a href="#portafolio" class="nav-link" data-section="portafolio">Portafolio</a>
+        <a href="#galeria"    class="nav-link" data-section="galeria">Galería</a>
         <a href="#videos"     class="nav-link" data-section="videos">Videos</a>
         <a href="#nosotros"   class="nav-link" data-section="nosotros">Nosotros</a>
         <a href="#planes"     class="nav-link" data-section="planes">Planes</a>
@@ -564,7 +565,7 @@
       <a href="#inicio"      class="mobile-link">Inicio</a>
       <a href="#sistemas"    class="mobile-link">Sistemas</a>
       <a href="#soluciones"  class="mobile-link">Soluciones</a>
-      <a href="#portafolio"  class="mobile-link">Portafolio</a>
+      <a href="#galeria"     class="mobile-link">Galería</a>
       <a href="#videos"      class="mobile-link">Videos</a>
       <a href="#nosotros"    class="mobile-link">Nosotros</a>
       <a href="#cursos"      class="mobile-link">Cursos</a>
@@ -884,232 +885,6 @@
       </div>
     </section>
 
-    <!-- =====================  PORTAFOLIO  ===================== -->
-    <section id="portafolio" class="section">
-      <div class="container-x">
-        <div class="flex flex-col md:flex-row md:items-end md:justify-between gap-6 reveal">
-          <div class="max-w-2xl">
-            <span class="eyebrow">Portafolio</span>
-            <h2 class="mt-4 text-3xl md:text-4xl font-head font-bold">Proyectos reales, problemas resueltos por MAFC Software</h2>
-            <p class="text-muted mt-4">Una selección de sistemas que hemos diseñado e implementado para distintos rubros. Filtra por categoría y explora capturas o demos en video.</p>
-          </div>
-        </div>
-
-        <!-- Badges de confianza -->
-        <div class="reveal flex flex-wrap gap-3 mt-6" data-delay="1">
-          <span class="trust-badge">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M20 6 9 17l-5-5" stroke-linecap="round" stroke-linejoin="round"/></svg>
-            Sistemas reales en producción
-          </span>
-          <span class="trust-badge">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M20 6 9 17l-5-5" stroke-linecap="round" stroke-linejoin="round"/></svg>
-            Código propio, sin plantillas
-          </span>
-          <span class="trust-badge">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M20 6 9 17l-5-5" stroke-linecap="round" stroke-linejoin="round"/></svg>
-            Soporte directo con quien lo construye
-          </span>
-        </div>
-
-        <!-- Filtros -->
-        <div class="flex flex-wrap gap-2 mt-8 reveal" role="tablist" aria-label="Filtrar proyectos">
-          <button class="filter-btn active" data-filter="all">Todos</button>
-          <button class="filter-btn" data-filter="pos">POS</button>
-          <button class="filter-btn" data-filter="crm">CRM</button>
-          <button class="filter-btn" data-filter="salud">Salud</button>
-          <button class="filter-btn" data-filter="inventario">Inventario</button>
-          <button class="filter-btn" data-filter="retail">Retail</button>
-        </div>
-
-        <!-- Grid -->
-        <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 mt-8" id="projectGrid">
-
-          <!-- Proyecto 1 -->
-          <article class="card project-card" data-category="crm pos salud">
-            <div class="project-media">
-              <button type="button" class="lightbox-trigger" aria-label="Ver en grande: Gestión e Historias Clínicas para Ópticas">
-                <img src="public/img/gestion-opticas.png" alt="Captura real del sistema de gestión e historias clínicas para la óptica Óptica Mavie" loading="lazy" width="1365" height="619" />
-                <span class="zoom-icon" aria-hidden="true">
-                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3M11 8v6M8 11h6" stroke-linecap="round"/></svg>
-                </span>
-              </button>
-            </div>
-            <div class="p-6">
-              <div class="flex flex-wrap gap-2 mb-3">
-                <span class="tag tag-accent">Ópticas</span><span class="tag">Salud</span><span class="tag">POS</span>
-              </div>
-              <h3 class="font-head font-semibold text-lg">Gestión e Historias Clínicas para Ópticas</h3>
-              <p class="text-muted text-sm mt-2">CRM + POS que centraliza pacientes, mediciones, recetas y ventas de armazones en una sola plataforma. Sistema real en producción para <strong>Óptica Mavie</strong>.</p>
-            </div>
-          </article>
-
-          <!-- Proyecto 2 (con video) -->
-          <article class="card project-card" data-category="crm salud">
-            <div class="project-media">
-              <img src="public/img/gestion-fisioterapia.jpeg" alt="Capturas reales del sistema de gestión e historias clínicas para el centro de fisioterapia Movimiento Koray" loading="lazy" width="1600" height="1600" />
-              <button class="play-btn"
-                      data-video="public/video/demo-fisioterapia.mp4"
-                      data-poster="public/img/gestion-fisioterapia.jpeg"
-                      data-title="Demo · Sistema para Centros de Fisioterapia"
-                      aria-label="Reproducir demo en video de Fisioterapia">
-                <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
-              </button>
-            </div>
-            <div class="p-6">
-              <div class="flex flex-wrap gap-2 mb-3">
-                <span class="tag tag-accent">Fisioterapia</span><span class="tag">Citas</span><span class="tag">CRM</span>
-              </div>
-              <h3 class="font-head font-semibold text-lg">Gestión e Historias Clínicas para Fisioterapia</h3>
-              <p class="text-muted text-sm mt-2">Agenda de citas, historias clínicas por sesión y seguimiento de tratamientos. Sistema real en producción para <strong>Movimiento Koray</strong>.</p>
-              <button class="btn btn-ghost btn-inline mt-4 text-sm"
-                      data-video="public/video/demo-fisioterapia.mp4"
-                      data-poster="public/img/gestion-fisioterapia.jpeg"
-                      data-title="Demo · Sistema para Centros de Fisioterapia">
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
-                Reproducir Demo en Video
-              </button>
-            </div>
-          </article>
-
-          <!-- Proyecto 3 -->
-          <article class="card project-card" data-category="pos">
-            <div class="project-media">
-              <button type="button" class="lightbox-trigger" aria-label="Ver en grande: POS y CRM para Restaurantes y Comida Rápida">
-                <img src="public/img/pos-restaurantes.jpeg" alt="Capturas reales del sistema POS y CRM para el restaurante Antojitos al Paso" loading="lazy" width="1600" height="1600" />
-                <span class="zoom-icon" aria-hidden="true">
-                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3M11 8v6M8 11h6" stroke-linecap="round"/></svg>
-                </span>
-              </button>
-            </div>
-            <div class="p-6">
-              <div class="flex flex-wrap gap-2 mb-3">
-                <span class="tag tag-accent">Restaurantes</span><span class="tag">Control de Pedidos</span><span class="tag">POS</span>
-              </div>
-              <h3 class="font-head font-semibold text-lg">POS y CRM para Restaurantes y Comida Rápida</h3>
-              <p class="text-muted text-sm mt-2">Control de mesas, comandas por área, cocina en tiempo real y reportes de ventas por producto y turno. Sistema real en producción para <strong>Antojitos al Paso</strong>.</p>
-            </div>
-          </article>
-
-          <!-- Proyecto 4 -->
-          <article class="card project-card" data-category="inventario">
-            <div class="project-media">
-              <button type="button" class="lightbox-trigger" aria-label="Ver en grande: Control de Inventarios y Gestión Comercial">
-                <img src="public/img/control-inventarios.jpeg" alt="Capturas reales del sistema web de control de inventarios desarrollado para Comercializadora T&amp;E S.A.S." loading="lazy" width="1600" height="1600" />
-                <span class="zoom-icon" aria-hidden="true">
-                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3M11 8v6M8 11h6" stroke-linecap="round"/></svg>
-                </span>
-              </button>
-            </div>
-            <div class="p-6">
-              <div class="flex flex-wrap gap-2 mb-3">
-                <span class="tag tag-accent">Inventario</span><span class="tag">ERP</span><span class="tag">Multi-sucursal</span>
-              </div>
-              <h3 class="font-head font-semibold text-lg">Control de Inventarios y Gestión Comercial</h3>
-              <p class="text-muted text-sm mt-2">Kardex con costo promedio ponderado, cierre contable por periodo y reportería consolidada. Sistema real en producción para <strong>Comercializadora T&amp;E S.A.S.</strong></p>
-            </div>
-          </article>
-
-          <!-- Proyecto 5 (con video) -->
-          <article class="card project-card" data-category="pos crm retail inventario">
-            <div class="project-media">
-              <img src="public/img/ventas-bodegas.jpeg" alt="Capturas reales del sistema de ventas y control de inventario para la bodega Comercial Ruiz" loading="lazy" width="1600" height="1600" />
-              <button class="play-btn"
-                      data-video="public/video/demo-bodega.mp4"
-                      data-poster="public/img/ventas-bodegas.jpeg"
-                      data-title="Demo · Sistema de Ventas para Bodegas"
-                      aria-label="Reproducir demo en video de Bodegas">
-                <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
-              </button>
-            </div>
-            <div class="p-6">
-              <div class="flex flex-wrap gap-2 mb-3">
-                <span class="tag tag-accent">Retail</span><span class="tag">Bodegas</span><span class="tag">Inventario Rápido</span>
-              </div>
-              <h3 class="font-head font-semibold text-lg">Ventas y Control de Inventario para Bodegas</h3>
-              <p class="text-muted text-sm mt-2">POS + CRM con venta rápida por código, control de inventario al instante y cierre de caja diario. Sistema real en producción para <strong>Comercial Ruiz</strong>.</p>
-              <button class="btn btn-ghost btn-inline mt-4 text-sm"
-                      data-video="public/video/demo-bodega.mp4"
-                      data-poster="public/img/ventas-bodegas.jpeg"
-                      data-title="Demo · Sistema de Ventas para Bodegas">
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
-                Reproducir Demo en Video
-              </button>
-            </div>
-          </article>
-
-          <!-- Proyecto 6: Clínicas dentales -->
-          <article class="card project-card" data-category="crm salud">
-            <div class="project-media">
-              <button type="button" class="lightbox-trigger" aria-label="Ver en grande: DentalCare OS · Software para Clínicas Dentales">
-                <img src="public/img/clinica-dental.jpg" alt="Pantalla de acceso de DentalCare OS, software de gestión para clínicas y consultorios odontológicos desarrollado por MAFC Software" loading="lazy" width="1600" height="823" />
-                <span class="zoom-icon" aria-hidden="true">
-                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3M11 8v6M8 11h6" stroke-linecap="round"/></svg>
-                </span>
-              </button>
-            </div>
-            <div class="p-6">
-              <div class="flex flex-wrap gap-2 mb-3">
-                <span class="tag tag-accent">Odontología</span><span class="tag">Salud</span><span class="tag">CRM</span>
-              </div>
-              <h3 class="font-head font-semibold text-lg">DentalCare OS · Software para Clínicas Dentales</h3>
-              <p class="text-muted text-sm mt-2">Tu consultorio organizado de principio a fin: agenda por doctor y sillón, expediente clínico con odontograma interactivo, presupuestos, abonos y recibos con QR de pago, con roles y auditoría.</p>
-            </div>
-          </article>
-
-          <!-- Proyecto 7: Gimnasios -->
-          <article class="card project-card" data-category="crm pos">
-            <div class="project-media">
-              <button type="button" class="lightbox-trigger" aria-label="Ver en grande: GymOS · Gestión Total para Gimnasios">
-                <img src="public/img/sistemas/gymos.jpg" alt="Pantalla de acceso de GymOS, sistema de gestión para gimnasios desarrollado por MAFC Software" loading="lazy" width="1600" height="824" />
-                <span class="zoom-icon" aria-hidden="true">
-                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3M11 8v6M8 11h6" stroke-linecap="round"/></svg>
-                </span>
-              </button>
-            </div>
-            <div class="p-6">
-              <div class="flex flex-wrap gap-2 mb-3">
-                <span class="tag tag-accent">Gimnasios</span><span class="tag">Membresías</span><span class="tag">POS</span>
-              </div>
-              <h3 class="font-head font-semibold text-lg">GymOS · Gestión Total para Gimnasios</h3>
-              <p class="text-muted text-sm mt-2">Cada ingreso, venta y membresía bajo control: socios, planes, ventas y caja en un solo panel para todo el equipo de tu gimnasio.</p>
-            </div>
-          </article>
-
-          <!-- Proyecto 8: Carnicerías -->
-          <article class="card project-card" data-category="pos inventario retail">
-            <div class="project-media">
-              <button type="button" class="lightbox-trigger" aria-label="Ver en grande: CarniPOS · ERP y Punto de Venta para Carnicerías">
-                <img src="public/img/pos-carnicerias.jpg" alt="Pantalla de acceso de CarniPOS, ERP y punto de venta con trazabilidad para carnicerías desarrollado por MAFC Software" loading="lazy" width="1600" height="824" />
-                <span class="zoom-icon" aria-hidden="true">
-                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3M11 8v6M8 11h6" stroke-linecap="round"/></svg>
-                </span>
-              </button>
-            </div>
-            <div class="p-6">
-              <div class="flex flex-wrap gap-2 mb-3">
-                <span class="tag tag-accent">Carnicerías</span><span class="tag">ERP</span><span class="tag">Trazabilidad</span>
-              </div>
-              <h3 class="font-head font-semibold text-lg">CarniPOS · ERP y Punto de Venta para Carnicerías</h3>
-              <p class="text-muted text-sm mt-2">Punto de venta, inventario y trazabilidad de cada producto en un solo sistema, para vender rápido y saber siempre qué entra, qué sale y cuánto ganas.</p>
-            </div>
-          </article>
-
-          <!-- Tarjeta CTA -->
-          <article class="card project-card grid place-items-center text-center p-8" data-category="all">
-            <div>
-              <div class="svc-icon mx-auto">
-                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 5v14M5 12h14" stroke-linecap="round"/></svg>
-              </div>
-              <h3 class="font-head font-semibold text-lg mt-4">¿Tu rubro no está aquí?</h3>
-              <p class="text-muted text-sm mt-2">Construimos el sistema exacto que tu negocio necesita.</p>
-              <a href="https://wa.me/51924996961?text=Hola%20MAFC%20Software,%20quisiera%20cotizar%20un%20software%20a%20medida"
-                 target="_blank" rel="noopener" class="btn btn-primary btn-inline mt-5 text-sm">Conversemos tu proyecto</a>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
     <!-- =====================  GALERÍA: SISTEMAS POR DENTRO  ===================== -->
     <section id="galeria" class="section">
       <div class="container-x">
@@ -1283,22 +1058,22 @@
         <!-- Grid de videos -->
         <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 mt-8">
           <article class="card yt-card reveal" data-delay="0">
-            <div class="yt-player" data-yt-id="CNvMaLKxeQY" data-yt-title="Hice un POS en la nube con Next.js + Supabase">
-                <button type="button" class="yt-thumb" data-yt-inline="CNvMaLKxeQY" aria-label="Reproducir aquí: Hice un POS en la nube con Next.js + Supabase">
-                  <img src="https://i.ytimg.com/vi/CNvMaLKxeQY/hqdefault.jpg" alt="Miniatura del video: Hice un POS en la nube con Next.js + Supabase" loading="lazy" width="480" height="360" />
+            <div class="yt-player" data-yt-id="kGs0NmkKxc8" data-yt-title="Así capacitamos a un restaurante en Mafc Restaurant">
+                <button type="button" class="yt-thumb" data-yt-inline="kGs0NmkKxc8" aria-label="Reproducir aquí: Así capacitamos a un restaurante en Mafc Restaurant">
+                  <img src="https://i.ytimg.com/vi/kGs0NmkKxc8/hqdefault.jpg" alt="Miniatura del video: Así capacitamos a un restaurante en Mafc Restaurant" loading="lazy" width="480" height="360" />
                   <span class="yt-play" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span>
                 </button>
               </div>
             <div class="p-5 flex flex-col flex-1">
               <div class="flex items-center justify-between gap-2 mb-2">
-                <span class="tag tag-accent">POS</span>
-                <time class="text-muted text-xs" datetime="2026-10-14">14 oct 2026</time>
+                <span class="tag tag-accent">Capacitación</span>
+                <time class="text-muted text-xs" datetime="2026-11-12">12 nov 2026</time>
               </div>
-              <h3 class="font-head font-semibold text-base leading-snug">Hice un POS en la nube con Next.js + Supabase</h3>
-              <p class="text-muted text-sm mt-2 flex-1">POS para bodegas con boletas, IGV 18% y ventas en tiempo real.</p>
+              <h3 class="font-head font-semibold text-base leading-snug">Así capacitamos a un restaurante en Mafc Restaurant</h3>
+              <p class="text-muted text-sm mt-2 flex-1">El equipo de La Previa aprende a tomar pedidos desde el celular y enviar la comanda al instante.</p>
               <div class="yt-actions">
-                <button type="button" class="yt-btn" data-yt-inline="CNvMaLKxeQY"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg> Reproducir</button>
-                <a class="yt-btn yt-btn-red" href="https://www.youtube.com/watch?v=CNvMaLKxeQY" target="_blank" rel="noopener" data-yt-link="CNvMaLKxeQY"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31.3 31.3 0 0 0 0 12a31.3 31.3 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31.3 31.3 0 0 0 24 12a31.3 31.3 0 0 0-.5-5.8ZM9.6 15.6V8.4l6.3 3.6-6.3 3.6Z"/></svg> YouTube</a>
+                <button type="button" class="yt-btn" data-yt-inline="kGs0NmkKxc8"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg> Reproducir</button>
+                <a class="yt-btn yt-btn-red" href="https://www.youtube.com/watch?v=kGs0NmkKxc8" target="_blank" rel="noopener" data-yt-link="kGs0NmkKxc8"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31.3 31.3 0 0 0 0 12a31.3 31.3 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31.3 31.3 0 0 0 24 12a31.3 31.3 0 0 0-.5-5.8ZM9.6 15.6V8.4l6.3 3.6-6.3 3.6Z"/></svg> YouTube</a>
               </div>
             </div>
           </article>
@@ -1830,7 +1605,6 @@
             <li><a href="#inicio" class="hover:text-white transition">Inicio</a></li>
             <li><a href="#sistemas" class="hover:text-white transition">Sistemas listos</a></li>
             <li><a href="#soluciones" class="hover:text-white transition">Soluciones</a></li>
-            <li><a href="#portafolio" class="hover:text-white transition">Portafolio</a></li>
             <li><a href="#galeria" class="hover:text-white transition">Galería</a></li>
             <li><a href="#videos" class="hover:text-white transition">Videos</a></li>
             <li><a href="#nosotros" class="hover:text-white transition">Nosotros</a></li>
@@ -1873,26 +1647,7 @@
     <svg width="30" height="30" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
   </a>
 
-  <!-- =====================  MODAL DE VIDEO  ===================== -->
-  <div id="videoModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" aria-hidden="true">
-    <div class="modal-backdrop"></div>
-    <div class="modal-card">
-      <button class="modal-close" aria-label="Cerrar video">
-        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M6 6l12 12M18 6 6 18" stroke-linecap="round"/></svg>
-      </button>
-      <video id="modalVideo" controls playsinline preload="metadata" poster="public/img/ventas-bodegas.jpeg">
-        <source id="modalSource" src="" type="video/mp4" />
-        Tu navegador no soporta la reproducción de video.
-      </video>
-      <div class="p-5 border-t border-[#232c3a] flex items-center justify-between gap-4 flex-wrap">
-        <h3 id="modalTitle" class="font-head font-semibold">Demo del sistema</h3>
-        <a href="https://wa.me/51924996961?text=Hola%20MAFC%20Software,%20me%20interesa%20este%20sistema%20que%20vi%20en%20la%20demo"
-           target="_blank" rel="noopener" class="btn btn-wa btn-inline text-sm">Quiero este sistema</a>
-      </div>
-    </div>
-  </div>
-
-  <!-- =====================  MODAL DE IMAGEN (LIGHTBOX PORTAFOLIO)  ===================== -->
+  <!-- =====================  MODAL DE IMAGEN (LIGHTBOX)  ===================== -->
   <div id="imageModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="imageModalTitle" aria-hidden="true">
     <div class="modal-backdrop"></div>
     <div class="modal-card">
@@ -1906,7 +1661,7 @@
         <div id="imageModalTags" class="flex flex-wrap gap-2"></div>
         <h3 id="imageModalTitle" class="font-head font-semibold text-lg"></h3>
         <p id="imageModalDesc" class="text-muted text-sm"></p>
-        <a href="https://wa.me/51924996961?text=Hola%20MAFC%20Software,%20me%20interesa%20este%20sistema%20que%20vi%20en%20el%20portafolio"
+        <a href="https://wa.me/51924996961?text=Hola%20MAFC%20Software,%20me%20interesa%20este%20sistema%20que%20vi%20en%20su%20web"
            target="_blank" rel="noopener" class="btn btn-wa btn-inline text-sm w-fit mt-1">Quiero un sistema similar</a>
       </div>
     </div>
