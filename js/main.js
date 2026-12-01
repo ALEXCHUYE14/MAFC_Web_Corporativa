@@ -54,6 +54,20 @@
         });
       });
     });
+
+    $$('a[data-product]').forEach(link => {
+      link.addEventListener('click', () => {
+        trackEvent('system_demo_click', { product: link.dataset.product });
+      });
+    });
+
+    $$('a[href*="hotmart.com"]').forEach(link => {
+      link.addEventListener('click', () => {
+        const card = link.closest('.course-card');
+        const title = card && $('h3', card);
+        trackEvent('hotmart_click', { product: title ? title.textContent.trim() : '' });
+      });
+    });
   }
 
   /* -------------------------------------------------------------------
@@ -218,10 +232,10 @@
   }
 
   /* -------------------------------------------------------------------
-     6b. Modal de imagen (lightbox del portafolio): abre en grande las
-         tarjetas que son solo captura (Ópticas, Restaurantes, Inventario).
-         Las tarjetas con video (Fisioterapia, Bodegas) siguen abriendo el
-         modal de video de arriba, sin cambios.
+     6b. Modal de imagen (lightbox): abre en grande las capturas del
+         portafolio, de los sistemas listos y de la galería. Las tarjetas
+         con video (Fisioterapia, Bodegas) siguen abriendo el modal de
+         video de arriba, sin cambios.
   ------------------------------------------------------------------- */
   function initImageLightbox() {
     const triggers = $$('.lightbox-trigger');
@@ -236,7 +250,7 @@
     const closeBtn = $('.modal-close', modal);
 
     const open = (trigger) => {
-      const card = trigger.closest('.project-card');
+      const card = trigger.closest('.project-card, .product-card, .gallery-item');
       const sourceImg = $('img', trigger);
       const heading   = card && $('h3', card);
       const paragraph = card && $('p', card);

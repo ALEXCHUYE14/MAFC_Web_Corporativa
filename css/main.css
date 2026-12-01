@@ -87,7 +87,9 @@ footer {
 }
 
 /* ------- Franjas alternas suaves (ritmo visual sin gradientes ruidosos) ------- */
-#soluciones, #metodologia, #nosotros { background: var(--bg-soft); }
+#soluciones, #metodologia, #nosotros, #galeria { background: var(--bg-soft); }
+/* Separador sutil entre dos secciones blancas consecutivas */
+#portafolio, #planes { border-top: 1px solid var(--border-soft); }
 
 /* ------- Superficies ------- */
 .surface {
@@ -269,6 +271,8 @@ footer {
 .mobile-panel.open .mobile-link:nth-child(6){ transition-delay:.36s; }
 .mobile-panel.open .mobile-link:nth-child(7){ transition-delay:.42s; }
 .mobile-panel.open .mobile-link:nth-child(8){ transition-delay:.48s; }
+.mobile-panel.open .mobile-link:nth-child(9){ transition-delay:.54s; }
+.mobile-panel.open .mobile-link:nth-child(10){ transition-delay:.60s; }
 .mobile-link:hover { color: var(--accent-2); }
 
 /* Hamburguesa animada (siempre sobre fondo azul marino) */
@@ -589,6 +593,40 @@ footer {
   background: var(--surface); border: 1px solid var(--border-soft);
   border-radius: 10px; padding: .4rem .75rem;
 }
+
+/* ------- Sistemas listos (productos con precio) ------- */
+.product-card { display: flex; flex-direction: column; }
+.product-media { position: relative; aspect-ratio: 16 / 10; overflow: hidden; background: var(--surface-2); border-bottom: 1px solid var(--border-soft); }
+.product-media img { width: 100%; height: 100%; object-fit: cover; object-position: center top; transition: transform .7s var(--ease); }
+.product-card:hover .product-media img { transform: scale(1.05); }
+.product-feats { list-style: none; margin: 1rem 0 0; padding: 0; display: flex; flex-direction: column; gap: .5rem; flex: 1; }
+.product-feats li { display: flex; align-items: flex-start; gap: .5rem; font-size: .85rem; color: var(--text); line-height: 1.45; }
+.product-feats svg { color: var(--success); flex-shrink: 0; margin-top: .15rem; }
+.product-price-box {
+  display: flex; flex-wrap: wrap; align-items: baseline; gap: .3rem;
+  margin-top: 1.25rem; padding-top: 1rem; border-top: 1px dashed var(--border);
+}
+.product-price { font-family: var(--font-head); font-weight: 800; font-size: 1.5rem; color: var(--text); line-height: 1.1; }
+.product-price-from { font-size: .8rem; color: var(--muted); }
+.product-price-note { width: 100%; font-size: .72rem; color: var(--muted); }
+.product-actions { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: 1.1rem; }
+.product-actions .btn { flex: 1 1 auto; justify-content: center; padding: .7rem 1rem; }
+.product-card-cta { border-style: dashed; border-color: rgba(var(--accent-rgb), .35); background: rgba(var(--accent-rgb), .03); }
+
+/* ------- Galería: pantallas reales ------- */
+.gallery-item { margin: 0; background: var(--surface); border: 1px solid var(--border-soft); border-radius: var(--radius); overflow: hidden; box-shadow: var(--shadow-soft); }
+.gallery-item { display: flex; flex-direction: column; }
+.gallery-item .lightbox-trigger { display: block; height: auto; aspect-ratio: 16 / 10; overflow: hidden; background: #fff; flex-shrink: 0; }
+.gallery-item .lightbox-trigger img { width: 100%; height: 100%; object-fit: cover; object-position: center top; transition: transform .7s var(--ease); }
+.gallery-item:hover .lightbox-trigger img { transform: scale(1.04); }
+.gallery-item figcaption { padding: .9rem 1rem 1rem; }
+.gallery-phone .lightbox-trigger { aspect-ratio: 520 / 1055; }
+.gallery-phone .lightbox-trigger img { object-fit: contain; }
+
+/* ------- Cursos y plantillas ------- */
+.course-card { display: flex; flex-direction: column; }
+.course-media { aspect-ratio: 1 / 1; overflow: hidden; background: var(--surface-2); border-bottom: 1px solid var(--border-soft); display: flex; align-items: center; justify-content: center; }
+.course-media img { width: 100%; height: 100%; object-fit: contain; }
 
 /* ------- Scrollbar ------- */
 ::-webkit-scrollbar { width: 11px; height: 11px; }

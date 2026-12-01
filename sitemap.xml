@@ -4,7 +4,7 @@
         xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
   <url>
     <loc>https://mafcsoftwareeirl.vercel.app/</loc>
-    <lastmod>2026-11-07</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image><image:loc>https://mafcsoftwareeirl.vercel.app/assets/og-image.jpg</image:loc></image:image>
@@ -15,7 +15,13 @@
     <image:image><image:loc>https://mafcsoftwareeirl.vercel.app/public/img/gestion-fisioterapia.jpeg</image:loc></image:image>
     <image:image><image:loc>https://mafcsoftwareeirl.vercel.app/public/img/ventas-bodegas.jpeg</image:loc></image:image>
     <image:image><image:loc>https://mafcsoftwareeirl.vercel.app/public/img/clinica-dental.jpg</image:loc></image:image>
-    <image:image><image:loc>https://mafcsoftwareeirl.vercel.app/public/img/gestion-gimnasios.jpg</image:loc></image:image>
+    <image:image><image:loc>https://mafcsoftwareeirl.vercel.app/public/img/sistemas/gymos.jpg</image:loc></image:image>
+    <image:image><image:loc>https://mafcsoftwareeirl.vercel.app/public/img/sistemas/restaurant-pos.jpg</image:loc></image:image>
+    <image:image><image:loc>https://mafcsoftwareeirl.vercel.app/public/img/sistemas/store-inventario.jpg</image:loc></image:image>
+    <image:image><image:loc>https://mafcsoftwareeirl.vercel.app/public/img/sistemas/carwash.jpg</image:loc></image:image>
+    <image:image><image:loc>https://mafcsoftwareeirl.vercel.app/public/img/sistemas/barberia.jpg</image:loc></image:image>
+    <image:image><image:loc>https://mafcsoftwareeirl.vercel.app/public/img/sistemas/store-dashboard.jpg</image:loc></image:image>
+    <image:image><image:loc>https://mafcsoftwareeirl.vercel.app/public/img/sistemas/mesero-mesas.jpg</image:loc></image:image>
     <image:image><image:loc>https://mafcsoftwareeirl.vercel.app/public/img/pos-carnicerias.jpg</image:loc></image:image>
     <video:video>
       <video:thumbnail_loc>https://i.ytimg.com/vi/58lYq8le70E/hqdefault.jpg</video:thumbnail_loc>

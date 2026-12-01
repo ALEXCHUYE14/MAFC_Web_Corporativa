@@ -216,3 +216,16 @@ perfiles reales cuando los tengas, o quita esos íconos mientras tanto.
 > Nota: abrir `index.html` con doble clic (`file://`) puede mostrar error en
 > los videos de YouTube; pruébalo con `python -m http.server 8080` o ya
 > desplegado en Vercel.
+
+## Cuarta ronda: sistemas listos, galería y cursos
+
+- **Sistemas listos** (`#sistemas`): fichas de Mafc Bodeguero, Mafc Restaurant,
+  Mafc Store, CarWash OS, DentalCare OS, Mafc Barbería y GymOS con precios de
+  los brochures 2026, enlace al sistema y botón de cotizar. Cada uno también
+  está en el JSON-LD como `SoftwareApplication` con su precio en soles.
+  Para cambiar un precio, edítalo en la ficha **y** en el JSON-LD.
+- **Galería** (`#galeria`): capturas reales en `public/img/sistemas/`.
+- **Cursos y plantillas** (`#cursos`): 3 productos de Hotmart; portadas en
+  `public/img/cursos/`.
+- Cifras de la portada: 63 sistemas en producción y 12 rubros.
+- Eventos nuevos de Analytics: `system_demo_click` y `hotmart_click`.
